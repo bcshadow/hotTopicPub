@@ -168,14 +168,6 @@
 /智元|灵犀|稚晖君|彭志辉|AgiBot/ => 智元机器人
 /众擎|EngineAI|赵同阳/ => 众擎机器人
 
-/黑神话|冯骥/ => 黑神话悟空
-
-/影之刃零|梁其伟/ => 影之刃零
-
-/三体|流浪地球|刘慈欣|郭帆/ => 三体/流浪地球
-
-申奥
-
 /京东|刘强东|\bJD\b|\bJingdong\b/ => 京东
 
 /字节|张一鸣|梁汝波|抖音|\bByteDance\b|\bTikTok\b|\bDouyin\b|\bLark\b|\bCapCut\b/ => 字节跳动
@@ -196,6 +188,9 @@
 /\bOpenAI\b|\bChatGPT\b|\bSora\b|\bDALL-E\b|\bSam Altman\b|\bGreg Brockman\b/ => OpenAI
 /\bAnthropic\b|\bClaude\b|\bDario Amodei\b/ => Claude
 
+/(?i)\bRAG\b|\bLangChain\b|\bLangGraph\b|\bLangSmith\b|\bHarrison\b\s+\bChase\b|检索增强生成|智能客服/=>AI应用
+
+/美职篮|美国职业篮球联赛|美国国家篮球协会|拉里·奥布莱恩杯|萧华|斯特恩|\bNBA\b|\bNational\b\s+\bBasketball\b\s+\bAssociation\b|\bAdam\b\s+\bSilver\b|\bDavid\b\s+\bStern\b|英超|英格兰足球超级联赛|英格兰超级联赛|马斯特斯|\bPremier\b\s+\bLeague\b|\bEPL\b|\bRichard\b\s+\bMasters\b|欧冠|欧洲冠军联赛|欧洲冠军杯|大耳朵杯|切费林|\bUEFA\b\s+\bChampions\b\s+\bLeague\b|\bUCL\b|\bAleksander\b\s+\bČeferin\b/ => 体育
 
 # ═══════════════════════════════════════════════════════════════
 #                         国家与地区
@@ -228,26 +223,14 @@
 # ═══════════════════════════════════════════════════════════════
 
 [AI 相关]
-/(?<![a-zA-Z])ai(?![a-zA-Z])/
+/(?<![a-zA-Z])ai(?![a-zA-Z])|\bAI\b|\bRAG\b|\bLangChain\b|\bLangGraph\b|\bLangSmith\b/i
 人工智能
-
-[芯片]
-芯片
-光刻机
-半导体
-
-/水电|雅鲁藏布江/ => 水电
-/光伏|太阳能/ => 光伏
-核能
-能源
 
 /自动驾驶|无人驾驶|智驾/ => 自动驾驶
 
 机器人
 /机械狗|四足/ => 机器狗
 具身智能
-
-/月球|登月|火星|宇宙|飞船|航天|空间站|卫星/ => 航天
 
 # 前沿科技
 量子
@@ -256,3 +239,7 @@
 
 # 产业政策
 生产力
+
+
+
+
