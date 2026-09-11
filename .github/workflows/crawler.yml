@@ -130,7 +130,7 @@ jobs:
         run: |
           if [ ! -f config/config.yaml ]; then
             echo "Error: Config missing"
-            exit 1
+            exit 1 
           fi
 
       - name: Run crawler
