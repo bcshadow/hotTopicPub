@@ -95,7 +95,6 @@ platforms:
       expected_domain: "v2ex.com"
     - id: "aihot"
       name: "AIHOT"
-      expected_domain: "aihot.news" 
     - id: "github"
       name: "Github"
       expected_domain: "github.com" 
